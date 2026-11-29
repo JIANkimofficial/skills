@@ -32,7 +32,8 @@ documentations/
 ├── 2_user_stories.md
 ├── 3_screen_list_and_user_flows.md
 ├── mockups/
-│   └── index.html
+│   ├── index.html
+│   └── board.html
 ├── 4_techspec.md
 ├── 5_frontend_architecture.md
 ├── 6_backend_architecture.md
