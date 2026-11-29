@@ -24,7 +24,7 @@
   .frame iframe { border:0; width:100%; height:100%; pointer-events:none; }
   .frame.live iframe { pointer-events:auto; }
   .frame.live .box { outline-color:var(--accent); }
-  .row-title { position:absolute; text-align:right; font-size:calc(16px / var(--s)); font-weight:700; color:#6a6a6a; }
+  .row-title { position:absolute; transform:translateX(-100%); white-space:nowrap; font-size:min(calc(16px / var(--s)), 120px); font-weight:700; color:#6a6a6a; }
   svg#links { position:absolute; left:0; top:0; overflow:visible; pointer-events:none; z-index:1; }
   svg#links path.link { fill:none; stroke:var(--accent); stroke-width:calc(1.5px / var(--s)); }
   svg#links text { fill:var(--accent); font-size:calc(11px / var(--s)); text-anchor:middle; dominant-baseline:middle;
@@ -83,7 +83,7 @@ BOARD.rows.forEach(row => {
   const rowH = Math.max(...row.frames.map(f => f.h || BOARD.frame.h));
   const t = document.createElement('div');
   t.className = 'row-title'; t.textContent = row.title;
-  Object.assign(t.style, { left: '0px', top: y + 'px', width: (TITLE_W - 80) + 'px' });
+  Object.assign(t.style, { left: (TITLE_W - 60) + 'px', top: y + 'px' });
   world.appendChild(t);
   let x = TITLE_W;
   row.frames.forEach(f => {
