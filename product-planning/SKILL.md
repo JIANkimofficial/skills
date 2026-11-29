@@ -2,7 +2,7 @@
 name: product-planning
 description: "Interview the user and review one document at a time to turn a product idea into seven ordered planning documents, an approved HTML mockup, and an AI implementation plan under documentations/. Use when the user wants guided product planning (one-pager, PRD, user stories, screens and flows, tech spec, architecture, implementation plan) or wants to resume an existing planning workflow. Triggers: 제품 기획, 기획해줘, 기획서 써줘, PRD 써줘, MVP 기획, 원페이저, 유저 스토리, 화면 설계, 'help me plan my product', 'write a PRD'."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   openclaw:
     category: "productivity"
 ---
@@ -45,6 +45,8 @@ Read the matching stage in [references/document-guide.md](references/document-gu
 ## Review gates
 
 These rules govern every stage. Other sections and references point here instead of restating them.
+
+After checking the stage criteria and before asking the user to confirm a draft or approve a mockup revision, run [review.py](scripts/review.py) as described in the [independent review guide](references/multi-agent-review.md). The author incorporates grounded findings and presents the revised artifact under the gates below.
 
 1. **One document at a time.** Draft only the current document. Reading downstream material for consistency is fine; drafting it early is not.
 2. **Present and stop.** Save the draft, link it, summarize its key decisions in a few lines, and ask the user to confirm it or name changes. Stop even when nothing is missing, including when the user supplied every answer up front. For example, in the user's language:

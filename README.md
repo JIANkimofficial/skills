@@ -38,6 +38,7 @@ npx skills add callmejustdodo/skills --skill ntfy-done-hook
 
 | Dependency | Required by | Install |
 |------------|-------------|---------|
+| Python 3, Codex CLI and one UX reviewer | product-planning | Sign in to Codex and either Claude Code or a Gemini model through Antigravity (`agy`) or Gemini CLI. |
 | [`gws`](https://github.com/nicholasgasior/gws) | followup-mail | See gws docs |
 | [`ntn`](https://ntn.dev) | voice-memo-2-meeting-note | `curl -fsSL https://ntn.dev \| bash` |
 | `ELEVENLABS_API_KEY` | voice-memo-2-meeting-note | [elevenlabs.io](https://elevenlabs.io) |
@@ -137,7 +138,9 @@ The skill:
 3. After the screens/flows document, builds an HTML mockup at `documentations/mockups/index.html` on a Figma-style screen board (`documentations/board.html`) that shows every screen side by side and later collects the built screens next to their mockups, and waits for separate approval before any technical design
 4. Proposes a starting stack (Next.js + Supabase for web, Swift or React Native for apps) and records your choice or explicit delegation
 
-Questions and replies follow your language. The documents are always written in English, quoting your own words with an English gloss; mockup UI copy uses your end users' language. It resumes from existing documents and re-reviews only what a changed decision affects. No external service or API key is required. Optional companion skills are listed in [skill-options.md](./product-planning/references/skill-options.md).
+Before asking for your decision, the author gets [two independent reviews](./product-planning/references/multi-agent-review.md) of each draft and applies grounded fixes. You confirm the documents and approve the named mockup revision.
+
+Questions and replies follow your language. The documents are always written in English, quoting your own words with an English gloss; mockup UI copy uses your end users' language. It resumes from existing documents and re-reviews only what a changed decision affects. Optional companion skills are listed in [skill-options.md](./product-planning/references/skill-options.md).
 
 ### card-news-publish
 

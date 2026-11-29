@@ -16,7 +16,7 @@ This skill owns the document paths, sequence, interview progress, per-document c
 
 ## Already-installed planning workflows
 
-When present, `deep-interview` and `plan` can provide useful interviewing, tradeoff, and verification methods. Their full OMX/OMC workflows may require state files, separate planning artifacts, runtime tools, approvals, or execution handoffs. They are not required stages of this skill. The `ralplan` shim is not a standalone interview helper. A separate consensus review is appropriate only when requested or justified by a consequential architecture decision.
+When present, `deep-interview` and `plan` can provide useful interviewing, tradeoff, and verification methods. Their full OMX/OMC workflows may require state files, separate planning artifacts, runtime tools, approvals, or execution handoffs. They are not required stages of this skill. The `ralplan` shim is not a standalone interview helper. The built-in [independent review](multi-agent-review.md) works without these companions.
 
 ## Optional installation commands
 
