@@ -16,7 +16,7 @@ Or install a single skill:
 npx skills add callmejustdodo/skills --skill followup-mail
 npx skills add callmejustdodo/skills --skill voice-memo-2-meeting-note
 npx skills add callmejustdodo/skills --skill mac-lag-doctor
-npx skills add callmejustdodo/skills --skill product-planning
+npx skills add . --skill product-planning  # Team version, from this fork's root
 npx skills add callmejustdodo/skills --skill card-news-publish
 npx skills add callmejustdodo/skills --skill korean-tax-invoice
 npx skills add callmejustdodo/skills --skill ntfy-done-hook
